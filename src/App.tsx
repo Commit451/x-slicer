@@ -1,5 +1,5 @@
 import {useEffect} from 'react'
-import {BrowserRouter, Link, Route, Routes, useLocation} from 'react-router-dom'
+import {BrowserRouter, Route, Routes, useLocation} from 'react-router-dom'
 import Home from './pages/Home'
 import Privacy from './pages/Privacy'
 import Terms from './pages/Terms'
@@ -17,7 +17,7 @@ function ScrollToTop() {
 
 function App() {
     return (
-        <BrowserRouter basename="/spaceport-web">
+        <BrowserRouter>
             <ScrollToTop/>
             <div className="app-container">
                 <Routes>

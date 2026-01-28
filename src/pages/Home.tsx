@@ -160,7 +160,7 @@ function Home() {
     )
 
     const handleDrop = useCallback(
-        async (event) => {
+        async (event: React.DragEvent<HTMLDivElement>) => {
             event.preventDefault()
             setIsDragActive(false)
             await handleFiles(event.dataTransfer.files)
@@ -168,7 +168,7 @@ function Home() {
         [handleFiles]
     )
 
-    const handleDragOver = useCallback((event) => {
+    const handleDragOver = useCallback((event: React.DragEvent<HTMLDivElement>) => {
         event.preventDefault()
         setIsDragActive(true)
     }, [])
@@ -177,7 +177,7 @@ function Home() {
         setIsDragActive(false)
     }, [])
 
-    const handleKeyDown = useCallback((event) => {
+    const handleKeyDown = useCallback((event: React.KeyboardEvent<HTMLDivElement>) => {
         if (event.key === 'Enter' || event.key === ' ') {
             event.preventDefault()
             inputRef.current?.click()
