@@ -192,7 +192,7 @@ function Home() {
                     <h1>Drop an image, grab {sliceCountLabel}.</h1>
                     <p className="subtitle">
                         Drag an image into the drop zone or click to browse. We slice it evenly from top to bottom and
-                        hand you four downloadable PNGs.
+                        hand you four downloadable PNGs, ready for posting on X / Twitter.
                     </p>
                     <div className="hero-actions">
                         <button
